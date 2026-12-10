@@ -1,6 +1,6 @@
 "use client"
 
-import { useState, useCallback, useRef } from "react";
+import { useState, useCallback, useRef, useEffect } from "react";
 import Map, { Source, Layer, Popup, MapMouseEvent, MapRef } from "react-map-gl/mapbox";
 import "mapbox-gl/dist/mapbox-gl.css";
 
@@ -19,6 +19,15 @@ export default function CustomMap() {
   const [cursor, setCursor] = useState("auto");
   const [mapLoaded, setMapLoaded] = useState(false); // 👈 track load state
 
+  // La carte vit dans une colonne qui s'élargit (animation) : on la redimensionne avec elle.
+  useEffect(() => {
+    const container = mapRef.current?.getMap()?.getContainer()?.parentElement;
+    if (!container) return;
+    const ro = new ResizeObserver(() => mapRef.current?.getMap()?.resize());
+    ro.observe(container);
+    return () => ro.disconnect();
+  }, [mapLoaded]);
+
   const pointLayerStyle = {
     id: 'points',
     type: 'circle' as const,
@@ -28,7 +37,9 @@ export default function CustomMap() {
       'circle-radius': 6,
       'circle-color': '#ffffff',
       'circle-stroke-width': 1,
-      'circle-stroke-color': '#ffffff'
+      'circle-stroke-color': '#ffffff',
+      // Le style "Standard" est en mode nuit : sans cette ligne, les couleurs sont assombries.
+      'circle-emissive-strength': 1
     }
   };
 
@@ -56,15 +67,14 @@ export default function CustomMap() {
   ref={mapRef}
   mapboxAccessToken="pk.eyJ1IjoiaGVucmlsYW5nb2lzc2U3NSIsImEiOiJjbWJwZWtpdHYwM21mMmxxeDM3NW1ua250In0.qRt_5M_JBYslwyRZ9xhw5w"
   initialViewState={{ longitude: -100, latitude: 40, zoom: 2 }}
-  style={{ width: "100vw", height: "100vh", margin: "auto" }}
+  style={{ width: "100%", height: "100%" }}
   mapStyle="mapbox://styles/henrilangoisse75/cm7yrjpgi00tn01scf1d40e4n"
   onLoad={() => {
     // The Standard style loads its imported fragments asynchronously after
     // "load" fires, so we wait for "idle" before adding our own source/layer
     // to avoid mapbox-gl's "Style is not done loading" crash.
     mapRef.current?.getMap().once("idle", () => {
-      setMapLoaded(true);
-      console.log("Map style fully loaded");
+      setMapLoaded(true);      console.log("Map style fully loaded");
     });
   }}
   onError={(e) => {
@@ -96,37 +106,20 @@ export default function CustomMap() {
           closeOnClick={false}
           className="map-popup"
         >
-          <div className="popup-content" style={{ color: 'white', backgroundColor: '#111', padding: '10px', borderRadius: '6px' }}>
-            <h3 style={{ fontWeight: 'bold', fontSize: '16px', marginBottom: '8px' }}>
-              {selectedPoint.title}
-            </h3>
+          <div className="popup-content">
+            <h3>{selectedPoint.title}</h3>
 
-            {selectedPoint.description && (
-              <p style={{ fontSize: '14px', marginBottom: '10px', lineHeight: '1.4' }}>
-                {selectedPoint.description}
-              </p>
-            )}
+            {selectedPoint.description && <p>{selectedPoint.description}</p>}
 
             {selectedPoint.url && (
-              <a href={selectedPoint.url} target="_blank" rel="noopener noreferrer"
-                 style={{ fontSize: '14px', display: 'block', color: 'white', textDecoration: 'underline' }}>
-                {selectedPoint.url}
+              <a href={selectedPoint.url} target="_blank" rel="noopener noreferrer">
+                {selectedPoint.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
               </a>
             )}
 
             {selectedPoint.imageUrl && (
-              <div style={{ marginTop: '10px', borderRadius: '4px', overflow: 'hidden' }}>
-                <img
-                  src={selectedPoint.imageUrl}
-                  alt={selectedPoint.title}
-                  style={{
-                    width: "100%",
-                    maxHeight: "150px",
-                    objectFit: "cover",
-                    display: "block"
-                  }}
-                />
-              </div>
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={selectedPoint.imageUrl} alt={selectedPoint.title} />
             )}
           </div>
         </Popup>
