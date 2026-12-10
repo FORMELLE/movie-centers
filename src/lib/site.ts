@@ -2,8 +2,7 @@
 
 export const SITE = {
   name: "Superstes",
-  tagline:
-    "Rencontres, projections, images et sons autour du cinéma, de l'art contemporain et de l'archive",
+  tagline: "Îles, déserts et continents de la mémoire",
   description:
     "Superstes est une association qui organise des rencontres et des projections, et publie des images et des sons autour du cinéma, de l'art contemporain et de l'archive. Elle tient aussi une carte interactive des archives audiovisuelles de la planète.",
   // TODO : remplacer par l'adresse e-mail réelle de l'association
