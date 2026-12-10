@@ -183,7 +183,7 @@ export default function Shell({ meta, buildDate, children }: ShellProps) {
                 className={`col${isActive ? " is-active" : ""}${section.id === "carte" ? " col--map" : ""}`}
                 aria-label={section.title}
               >
-                {isHome && <HoverImage src={section.image} effect={section.effect} />}
+                {isHome && <HoverImage src={section.image} />}
                 <Link
                   href={isActive ? "/" : section.href}
                   className="col__head"

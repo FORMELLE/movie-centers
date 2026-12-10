@@ -50,11 +50,11 @@ Légende ou texte d'accompagnement.
 ## Les fichiers (images, sons)
 
 - Déposez-les dans `public/media/` ; le chemin à écrire commence par `/media/`.
-- Les 4 grandes images de la page d'accueil sont dans `public/images/home/` : remplacez-les par vos photos en gardant les mêmes noms, ou changez les noms dans `src/lib/site.ts`.
+- Les 4 grandes images de la page d'accueil (noir et blanc, format portrait) sont dans `public/images/home/` : remplacez-les en gardant les mêmes noms (`.jpg`), ou changez les noms dans `src/lib/site.ts`.
 - Pensez à réduire les images avant de les ajouter (idéalement moins de 500 Ko) et à utiliser du `.mp3` pour les sons.
 
 ## Les textes du site
 
-Le nom, la phrase d'accroche, l'adresse e-mail, et le choix de l'effet au survol de chaque image d'accueil (`mono` = noir et blanc vers couleurs, `bitmap` = bitmap vers image normale) se règlent dans `src/lib/site.ts`.
+Le nom, la phrase d'accroche et l'adresse e-mail se règlent dans `src/lib/site.ts`. L'effet bitmap des images d'accueil (taille des pixels, couleurs) se règle en haut de `src/components/HoverImage.tsx` (`CELL`, `INK`, `PAPER`).
 
 Les articles « [Exemple] » sont là pour montrer la mise en page : supprimez-les (supprimez simplement le fichier) quand vous avez publié les vôtres.

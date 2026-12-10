@@ -16,11 +16,8 @@ export interface SectionDef {
   id: SectionId;
   title: string;
   href: string;
-  // Image de la page d'accueil + effet au survol :
-  //  - "mono"   : noir et blanc  -> couleurs
-  //  - "bitmap" : bitmap (pixels) -> image normale
+  // Image (noir et blanc) de la page d'accueil. Au survol : bitmap fin -> image nette.
   image: string;
-  effect: "mono" | "bitmap";
 }
 
 export const SECTIONS: SectionDef[] = [
@@ -28,29 +25,25 @@ export const SECTIONS: SectionDef[] = [
     id: "evenements",
     title: "Événements",
     href: "/evenements",
-    image: "/images/home/evenements.svg",
-    effect: "mono",
+    image: "/images/home/evenements.jpg",
   },
   {
     id: "articles",
     title: "Articles",
     href: "/articles",
-    image: "/images/home/articles.svg",
-    effect: "bitmap",
+    image: "/images/home/articles.jpg",
   },
   {
     id: "images-et-son",
     title: "Images et son",
     href: "/images-et-son",
-    image: "/images/home/images-et-son.svg",
-    effect: "mono",
+    image: "/images/home/images-et-son.jpg",
   },
   {
     id: "carte",
     title: "Carte interactive des archives audiovisuelles",
     href: "/carte",
-    image: "/images/home/carte.svg",
-    effect: "bitmap",
+    image: "/images/home/carte.jpg",
   },
 ];
 

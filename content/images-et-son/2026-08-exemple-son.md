@@ -3,7 +3,7 @@ title: "[Exemple] Son : drone de test"
 date: "2026-08-03"
 kind: "audio"
 file: "/media/exemple-son.wav"
-cover: "/images/home/images-et-son.svg"
+cover: "/images/home/images-et-son.jpg"
 credit: "Crédit : à renseigner"
 ---
 
