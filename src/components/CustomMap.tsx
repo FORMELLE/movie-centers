@@ -35,9 +35,9 @@ export default function CustomMap() {
     'source-layer': 'GENERALfileWWFilmarchives-5acqbg',
     paint: {
       'circle-radius': 6,
-      'circle-color': '#ffffff',
+      'circle-color': '#f2cb07',
       'circle-stroke-width': 1,
-      'circle-stroke-color': '#ffffff',
+      'circle-stroke-color': '#f2cb07',
       // Le style "Standard" est en mode nuit : sans cette ligne, les couleurs sont assombries.
       'circle-emissive-strength': 1
     }
@@ -74,7 +74,8 @@ export default function CustomMap() {
     // "load" fires, so we wait for "idle" before adding our own source/layer
     // to avoid mapbox-gl's "Style is not done loading" crash.
     mapRef.current?.getMap().once("idle", () => {
-      setMapLoaded(true);      console.log("Map style fully loaded");
+      setMapLoaded(true);
+      console.log("Map style fully loaded");
     });
   }}
   onError={(e) => {
