@@ -22,7 +22,7 @@ export default function InfoPage() {
           <Link href="/articles">Articles</Link> : textes, notes de lecture et recherches.
         </li>
         <li>
-          <Link href="/images-et-son">Images et son</Link> : documents visuels et sonores.
+          <Link href="/images-et-son">Images & sons</Link> : documents visuels et sonores.
         </li>
         <li>
           <Link href="/carte">Carte</Link> : la carte interactive des archives audiovisuelles, les institutions qui

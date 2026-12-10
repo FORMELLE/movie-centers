@@ -10,19 +10,25 @@ const path = require("path");
 const N = 32;
 
 // ---- Réglages du rendu ----
-const BLACK_POINT = 0.045; // en dessous : noir pur (0 à 1). Les valeurs de la carte de nuit sont très basses.
-const WHITE_POINT = 0.17; // au dessus : blanc pur
-const GAMMA = 1.25; // > 1 assombrit les gris moyens (plus de contraste), < 1 les éclaircit
-const WARM = 0.0; // 0 = gris neutre ; 0.05 = très léger ton chaud sur les blancs
+// Rendu volontairement très plat : presque aucune nuance de gris.
+//  - tons très sombres  -> noir
+//  - tons de terre      -> UN seul gris (LAND_LEVEL), sans relief ni massifs
+//  - tons clairs (frontières, lignes) -> blanc
+const FLOOR = 0.02; // en dessous : noir pur
+const KNEE = 0.05; // au dessus : la terre est d'un gris uniforme
+const LAND_LEVEL = 0.58; // gris de la terre (0 = noir, 1 = blanc)
+const LINE_START = 0.2; // à partir d'ici : on monte vers le blanc (frontières)
+const LINE_END = 0.4;
+
+const smooth = (a, b, x) => {
+  const t = Math.min(1, Math.max(0, (x - a) / (b - a)));
+  return t * t * (3 - 2 * t);
+};
 
 function grade(r, g, b) {
-  // luminance perçue (les couleurs sont d'abord ramenées en gris)
   const L = (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
-  let t = (L - BLACK_POINT) / (WHITE_POINT - BLACK_POINT);
-  t = Math.min(1, Math.max(0, t));
-  t = Math.pow(t, GAMMA);
-  const v = t * 255;
-  return [Math.min(255, v * (1 + WARM)), v, Math.max(0, v * (1 - WARM))];
+  const v = Math.max(smooth(FLOOR, KNEE, L) * LAND_LEVEL, smooth(LINE_START, LINE_END, L)) * 255;
+  return [v, v, v];
 }
 
 const buf = Buffer.alloc(N * N * N * 3);

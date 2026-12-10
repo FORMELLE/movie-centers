@@ -70,7 +70,7 @@ export default function CustomMap() {
   style={{ width: "100%", height: "100%" }}
   mapStyle="mapbox://styles/henrilangoisse75/cm7yrjpgi00tn01scf1d40e4n"
   // Espace noir pur, sans halo d'atmosphere autour de la planete
-  fog={{ color: "#000000", "high-color": "#000000", "space-color": "#000000", "horizon-blend": 0, "star-intensity": 0 }}
+  fog={{ color: "#0b0b0c", "high-color": "#0b0b0c", "space-color": "#0b0b0c", "horizon-blend": 0, "star-intensity": 0 }}
   onLoad={() => {
     // The Standard style loads its imported fragments asynchronously after
     // "load" fires, so we wait for "idle" before adding our own source/layer
@@ -90,6 +90,21 @@ export default function CustomMap() {
   onClick={mapLoaded ? onClick : undefined}
 >
 {mapLoaded && (
+<>
+<Source
+  id="water-source"
+  type="vector"
+  url="mapbox://mapbox.mapbox-streets-v8"
+>
+  {/* Mers et lacs en noir du site (#0b0b0c) : la mer se confond avec le fond de la page */}
+  <Layer
+    id="water-black"
+    type="fill"
+    source-layer="water"
+    slot="middle"
+    paint={{ "fill-color": "#0b0b0c", "fill-emissive-strength": 1 }}
+  />
+</Source>
 <Source
   id="points-source"
   type="vector"
@@ -97,6 +112,7 @@ export default function CustomMap() {
 >
   <Layer {...pointLayerStyle} />
 </Source>
+</>
 )}
 
       {selectedPoint && (

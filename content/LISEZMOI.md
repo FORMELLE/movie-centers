@@ -6,7 +6,7 @@ Chaque page du site est un petit fichier texte (`.md`) rangé dans un dossier :
 |---|---|
 | `content/evenements/` | un événement (à venir ou passé, selon sa date) |
 | `content/articles/` | un article |
-| `content/images-et-son/` | une image ou un son |
+| `content/images-et-son/` | une image ou un son (rubrique « Images & sons ») |
 
 **Pour créer une page :** copiez un fichier existant du même dossier, renommez-le (sans espaces ni accents, par exemple `2027-03-05-projection-chris-marker.md`), puis changez le texte.
 

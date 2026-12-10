@@ -138,6 +138,7 @@ a {
   background: var(--fg);
 }
 
+/* Pastilles des sous-rubriques (articles, événements...) : fond jaune */
 .pill--item {
   display: block;
   width: fit-content;
@@ -145,6 +146,14 @@ a {
   padding: 8px 16px;
   border-radius: 22px;
   font-size: 15px;
+  background: var(--accent);
+  color: #000;
+}
+
+.pill--item:hover,
+.pill--item:focus-visible {
+  background: var(--fg);
+  color: #000;
 }
 
 .pill__title {
@@ -346,7 +355,7 @@ a {
   }
 }
 
-/* ---------- Grille Images et son ---------- */
+/* ---------- Grille Images et sons ---------- */
 
 .grid {
   display: grid;
@@ -407,8 +416,8 @@ a {
   top: 8px;
   padding: 1px 9px;
   border-radius: 999px;
-  background: var(--pill-bg);
-  color: var(--pill-fg);
+  background: var(--accent);
+  color: #000;
   font-size: 11px;
 }
 

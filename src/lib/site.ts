@@ -35,7 +35,7 @@ export const SECTIONS: SectionDef[] = [
   },
   {
     id: "images-et-son",
-    title: "Images et son",
+    title: "Images & sons",
     href: "/images-et-son",
     image: "/images/home/images-et-son.jpg",
   },
