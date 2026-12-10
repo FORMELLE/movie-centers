@@ -41,7 +41,7 @@ export const SECTIONS: SectionDef[] = [
   },
   {
     id: "carte",
-    title: "Carte interactive des archives audiovisuelles",
+    title: "Carte",
     href: "/carte",
     image: "/images/home/carte.jpg",
   },

@@ -10,9 +10,9 @@ const path = require("path");
 const N = 32;
 
 // ---- Réglages du rendu ----
-const BLACK_POINT = 0.05; // en dessous : noir pur (0 à 1)
-const WHITE_POINT = 0.70; // au dessus : blanc pur
-const GAMMA = 0.85; // < 1 éclaircit les gris moyens, > 1 les assombrit
+const BLACK_POINT = 0.045; // en dessous : noir pur (0 à 1). Les valeurs de la carte de nuit sont très basses.
+const WHITE_POINT = 0.17; // au dessus : blanc pur
+const GAMMA = 1.25; // > 1 assombrit les gris moyens (plus de contraste), < 1 les éclaircit
 const WARM = 0.0; // 0 = gris neutre ; 0.05 = très léger ton chaud sur les blancs
 
 function grade(r, g, b) {

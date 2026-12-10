@@ -691,3 +691,11 @@ a {
     display: none;
   }
 }
+
+/* ---------- Carte : crédits Mapbox / OpenStreetMap / "Improve this map" masqués ---------- */
+/* Valable à toutes les tailles d'écran (mobile compris). */
+.mapboxgl-ctrl-attrib,
+.mapboxgl-ctrl-bottom-right,
+.mapboxgl-ctrl-bottom-left {
+  display: none !important;
+}

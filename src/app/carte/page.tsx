@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import CustomMap from "../../components/CustomMap";
 
 export const metadata: Metadata = {
-  title: "Carte interactive des archives audiovisuelles",
+  title: "Carte",
 };
 
 export default function CartePage() {

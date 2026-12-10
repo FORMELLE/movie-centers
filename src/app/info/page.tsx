@@ -25,7 +25,7 @@ export default function InfoPage() {
           <Link href="/images-et-son">Images et son</Link> : documents visuels et sonores.
         </li>
         <li>
-          <Link href="/carte">Carte interactive des archives audiovisuelles</Link> : les institutions qui
+          <Link href="/carte">Carte</Link> : la carte interactive des archives audiovisuelles, les institutions qui
           conservent la mémoire des images et des sons dans le monde.
         </li>
       </ul>
@@ -33,6 +33,9 @@ export default function InfoPage() {
       <p>
         Pour nous écrire, proposer une archive à ajouter à la carte ou signaler un lien mort :{" "}
         <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+      </p>
+      <p style={{ fontSize: "13px", opacity: 0.6 }}>
+        Fond de carte : © Mapbox, © OpenStreetMap contributors.
       </p>
     </div>
   );

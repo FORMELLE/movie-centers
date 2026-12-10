@@ -66,9 +66,11 @@ export default function CustomMap() {
    <Map
   ref={mapRef}
   mapboxAccessToken="pk.eyJ1IjoiaGVucmlsYW5nb2lzc2U3NSIsImEiOiJjbWJwZWtpdHYwM21mMmxxeDM3NW1ua250In0.qRt_5M_JBYslwyRZ9xhw5w"
-  initialViewState={{ longitude: -100, latitude: 40, zoom: 2 }}
+  initialViewState={{ longitude: 2.5, latitude: 46.6, zoom: 4.2 }}
   style={{ width: "100%", height: "100%" }}
   mapStyle="mapbox://styles/henrilangoisse75/cm7yrjpgi00tn01scf1d40e4n"
+  // Espace noir pur, sans halo d'atmosphere autour de la planete
+  fog={{ color: "#000000", "high-color": "#000000", "space-color": "#000000", "horizon-blend": 0, "star-intensity": 0 }}
   onLoad={() => {
     // The Standard style loads its imported fragments asynchronously after
     // "load" fires, so we wait for "idle" before adding our own source/layer
