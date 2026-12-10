@@ -211,7 +211,7 @@ export default function Shell({ meta, buildDate, children }: ShellProps) {
             <circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" strokeWidth="1.8" />
             <circle cx="12" cy="12" r="3.6" fill="currentColor" />
             <circle cx="36" cy="12" r="10.5" fill="currentColor" />
-            <path d="M28 18L44 6" stroke="#0b0b0c" strokeWidth="2.2" />
+            <path d="M28 18L44 6" stroke="#000000" strokeWidth="2.2" />
           </svg>
         </Link>
         <nav className="footer__links" aria-label="Pied de page">

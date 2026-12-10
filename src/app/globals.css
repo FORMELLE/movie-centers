@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #0b0b0c;
+  --bg: #000000;
   --panel: #131315;
   --line: #2a2c2f;
   --fg: #f2f2f2;
   --muted: #9a9da1;
   --accent: #f2cb07;
   --pill-bg: #f2f2f2;
-  --pill-fg: #0b0b0c;
+  --pill-fg: #000000;
   --collapsed: clamp(150px, 16vw, 230px);
   --header-h: 44px;
   --footer-h: 52px;
@@ -335,14 +335,9 @@ a {
   transition: opacity 0.45s var(--ease);
 }
 
-.col:hover .himg__bitmap,
-.col:focus-within .himg__bitmap {
-  opacity: 0;
-}
-
-/* Écrans tactiles : pas de survol, on montre directement l'image nette */
-@media (hover: none) {
-  .himg__bitmap {
+/* Ordinateur : survol de la colonne -> image nette. Téléphone : le bitmap animé reste visible. */
+@media (hover: hover) {
+  .col:hover .himg__bitmap {
     opacity: 0;
   }
 }
@@ -579,6 +574,25 @@ a {
 .map-wrap {
   position: absolute;
   inset: 0;
+  background: #000000; /* fond noir pendant le chargement de la carte */
+}
+
+/* Petit point jaune qui pulse pendant le chargement */
+.map-loading {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: map-pulse 1.1s ease-in-out infinite;
+}
+
+@keyframes map-pulse {
+  0%, 100% { transform: scale(0.6); opacity: 0.5; }
+  50% { transform: scale(1.2); opacity: 1; }
 }
 
 .mapboxgl-ctrl-logo {
@@ -592,8 +606,8 @@ a {
 }
 
 .map-popup .mapboxgl-popup-tip {
-  border-top-color: #0b0b0c;
-  border-bottom-color: #0b0b0c;
+  border-top-color: #000000;
+  border-bottom-color: #000000;
 }
 
 .map-popup .mapboxgl-popup-close-button {
@@ -613,7 +627,7 @@ a {
   max-width: 300px;
   padding: 14px 16px;
   border-radius: 14px;
-  background: #0b0b0c;
+  background: #000000;
   color: var(--fg);
   font-family: var(--font-poppins), Arial, sans-serif;
 }
