@@ -6,25 +6,44 @@ place: "La Clef Revival, 34 rue Daubenton, Paris 5e"
 category: "Projection"
 ---
 
-Première soirée du **Chaos Cassette Club**, vendredi 4 décembre 2026 à La Clef Revival : une projection en hommage à **Floris Roosen**, physicien, pirate des ondes et acteur principal de *Decoder*, disparu en septembre dernier.
+**Chaos Cassette Club (Krach THF + Decoder + Klaus Maeck + Axel Larsen)**
 
-## Au programme
+Soirée hommage à Floris Roosen (physicien et pirate des ondes)
 
-**Krach THF** d'Olivier Pérusat (2022, 20 min). Un chercheur indépendant étudie l'effet des ondes sur le cerveau humain, l'équilibre et le déséquilibre des systèmes nerveux comme des systèmes économiques. Il tente de brouiller les ondes du trading à haute fréquence qui passent près de chez lui, pour provoquer des krachs éclairs.
+*Decoder* de Muscha / 1984 / Allemagne / 1h28 / VostFr
 
-**Decoder** de Muscha (1984, Allemagne, 1h28, VOSTFR). Inspiré de *The Electronic Revolution*, l'essai de William S. Burroughs, et de la technique du cut-up qu'il a popularisée, le film suit un pirate qui détourne la muzak, cette musique d'ambiance consensuelle et commerciale, pour en faire une arme sonore. Avec Burroughs, FM Einheit, Genesis P-Orridge et Christiane F., il s'inscrit au cœur de la mouvance indus, née quelques années plus tôt au Royaume-Uni, et deviendra un manifeste pour la scène indus et pour de nombreux collectifs de hackers, en Europe notamment.
+![Photogramme de Decoder : un homme sur un petit écran, devant des barres de couleur](/media/decoder-ecran.webp)
 
-## Après la projection
+« Information is like a bank. Some of us are rich, some of us are poor with information. All of us can be rich. Our job, your job is to rob the bank, to kill the guards. » – Decoder/Genesis P-Orridge
 
-- un échange avec **Klaus Maeck**, coauteur et producteur du film ;
-- la soirée s'est prolongée en Salle Poly avec le live d'**Axel Larsen** (Paris, Simple music experience).
+**Krach THF** d'Olivier Pérusat (20 min, 2022)
+
+« Un chercheur indépendant explore l'effet des ondes sur le cerveau humain. Il travaille sur l'équilibre et le déséquilibre des systèmes nerveux et économiques et va tenter de brouiller les ondes du trading à haute fréquence qui transitent autour de chez lui pour générer des krachs éclairs. »
+
+Projection en hommage à Floris Roosen, ami, physicien, pirate des ondes et acteur principal du film, disparu en septembre dernier.
+
+**Decoder** de Muscha (1984)
+
+Inspiré de *The Electronic Revolution*, essai de William S. Burroughs, et de la technique du cut-up qu'il a popularisée, ce film culte suit un pirate qui détourne la muzak omniprésente, consensuelle et commerciale, pour en faire une arme sonore redoutable.
+
+Porté par des figures comme Burroughs, FM Einheit, Genesis P-Orridge et Christiane F., *Decoder* s'inscrit au cœur de la mouvance indus, née quelques années plus tôt au Royaume-Uni.
+
+Il deviendra plus tard un manifeste de la scène indus et une matrice idéologico-poétique pour de nombreux collectifs de hackers, notamment en Europe.
+
+![Photogramme de Decoder : un homme assis devant un mur d'écrans de contrôle](/media/decoder-regie.webp)
+
+La projection sera suivie d'un échange avec Klaus Maeck, coauteur et producteur du film, animé par Hugo Lapassade.
+
+La soirée se prolonge en Salle Poly avec le live d'Axel Larsen (Paris, Simple music experience). CCC ! Déscription ? Cool Chaotique Cassette dub
 
 Avec le soutien du Goethe-Institut Paris.
 
-## Infos pratiques
+## Informations pratiques
 
-- La Clef Revival, 34 rue Daubenton, Paris 5e
-- Séance à 20h, versions originales sous-titrées
-- Prix libre, avec une adhésion annuelle de 5 à 15 € selon vos moyens
+- Au 34, rue Daubenton, Paris 5e. Ouvert du mercredi au dimanche, versions originales sous-titrées.
+- Lancement de la séance à 20h00.
+- **Tarifs** : toutes les séances sont à prix libre, avec une adhésion annuelle de 5 à 15 €, selon vos moyens.
+- **Horaires** : le café/bar ouvre une heure avant la séance ; la billetterie ouvre 1h avant la séance, sans réservation.
+- **Accessibilité** : le café/bar est accessible en fauteuil roulant, mais pas les deux salles de cinéma. Si le programme indique que des sous-titres SME sont disponibles, vous pouvez demander leur activation à l'accueil 20 min avant la séance.
 
-Programme complet : [laclefrevival.org](https://laclefrevival.org/project/chaos-cassette-club-krach-thf-decoder-klaus-maeck-axel-larsen/)
+Source : [La Clef Revival](https://laclefrevival.org/project/chaos-cassette-club-krach-thf-decoder-klaus-maeck-axel-larsen/)
