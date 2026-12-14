@@ -1,10 +1,12 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 interface Props {
   src: string;
   alt?: string;
+  /** false : l'image s'efface en fondu puis disparaît (l'animation s'arrête). */
+  show?: boolean;
 }
 
 // ---------- Réglages de l'effet bitmap ----------
@@ -49,7 +51,23 @@ const PAPER32 = pack(PAPER);
  * Le composant n'existe que sur l'accueil : dès qu'on ouvre une rubrique, l'effet s'arrête.
  * Styles : globals.css (.himg).
  */
-export default function HoverImage({ src, alt = "" }: Props) {
+const FADE_OUT_MS = 600;
+
+export default function HoverImage({ src, alt = "", show = true }: Props) {
+  const [mounted, setMounted] = useState(show);
+  useEffect(() => {
+    if (show) {
+      setMounted(true);
+      return;
+    }
+    // on laisse le temps au fondu de se terminer avant de retirer l'image (et son animation)
+    const t = window.setTimeout(() => setMounted(false), FADE_OUT_MS);
+    return () => window.clearTimeout(t);
+  }, [show]);
+  return mounted ? <BitmapImage src={src} alt={alt} off={!show} /> : null;
+}
+
+function BitmapImage({ src, alt, off }: { src: string; alt: string; off: boolean }) {
   const wrapRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
@@ -186,7 +204,7 @@ export default function HoverImage({ src, alt = "" }: Props) {
   }, [src]);
 
   return (
-    <div ref={wrapRef} className="himg" aria-hidden={alt ? undefined : true}>
+    <div ref={wrapRef} className={`himg${off ? " himg--off" : ""}`} aria-hidden={alt ? undefined : true}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img className="himg__img" src={src} alt={alt} loading="eager" />
       <canvas ref={canvasRef} className="himg__bitmap" />

@@ -36,10 +36,7 @@ La séance sera suivie d'une discussion.
 
 ## Informations pratiques
 
-- Au 34, rue Daubenton, Paris 5e. Ouvert du mercredi au dimanche, versions originales sous-titrées.
-- Lancement de la séance à 16h00.
-- **Tarifs** : toutes les séances sont à prix libre, avec une adhésion annuelle de 5 à 15 €, selon vos moyens.
-- **Horaires** : le café/bar ouvre une heure avant la séance ; la billetterie ouvre 1h avant la séance, sans réservation.
-- **Accessibilité** : le café/bar est accessible en fauteuil roulant, mais pas les deux salles de cinéma. Si le programme indique que des sous-titres SME sont disponibles, vous pouvez demander leur activation à l'accueil 20 min avant la séance.
+- La Clef Revival, 34 rue Daubenton, Paris 5e. Séance à 16h, en version originale sous-titrée.
+- Prix libre, avec une adhésion annuelle de 5 à 15 €.
 
 Source : [La Clef Revival](https://laclefrevival.org/project/farouk-beloufa/)

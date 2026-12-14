@@ -183,7 +183,11 @@ export default function Shell({ meta, buildDate, children }: ShellProps) {
                 className={`col${isActive ? " is-active" : ""}${section.id === "carte" ? " col--map" : ""}`}
                 aria-label={section.title}
               >
-                {isHome && <HoverImage src={section.image} />}
+                <HoverImage src={section.image} show={isHome} />
+                {isHome && (
+                  // Sur l'accueil, toute la colonne (l'image) est cliquable, pas seulement le "+"
+                  <Link href={section.href} className="col__cover" aria-hidden="true" tabIndex={-1} />
+                )}
                 <Link
                   href={isActive ? "/" : section.href}
                   className="col__head"

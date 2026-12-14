@@ -1,14 +1,23 @@
 import type { Metadata } from "next";
-import { Poppins } from "next/font/google";
+import { Crimson_Text, Poppins } from "next/font/google";
 import "./globals.css";
 import Shell from "../components/Shell";
 import { getAllMeta } from "../lib/content";
 import { SITE } from "../lib/site";
 
+// Poppins : habillage du site (menus, titres de colonnes, pastilles...)
 const poppins = Poppins({
   variable: "--font-poppins",
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
+});
+
+// Crimson Text : texte des billets (articles, événements, images et sons)
+const crimson = Crimson_Text({
+  variable: "--font-crimson",
+  subsets: ["latin"],
+  weight: ["400", "600", "700"],
+  style: ["normal", "italic"],
 });
 
 export const metadata: Metadata = {
@@ -35,7 +44,7 @@ export default function RootLayout({
 
   return (
     <html lang="fr">
-      <body className={poppins.variable}>
+      <body className={`${poppins.variable} ${crimson.variable}`}>
         <Shell meta={meta} buildDate={buildDate}>
           {children}
         </Shell>
