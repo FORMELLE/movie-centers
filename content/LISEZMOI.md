@@ -8,7 +8,7 @@ Chaque page du site est un petit fichier texte (`.md`) rangé dans un dossier :
 | `content/articles/` | un article |
 | `content/images-et-son/` | une image ou un son (rubrique « Images & sons ») |
 
-**Pour créer une page :** copiez un fichier existant du même dossier, renommez-le (sans espaces ni accents, par exemple `2027-03-05-projection-chris-marker.md`), puis changez le texte.
+**Pour créer une page :** copiez un fichier existant du même dossier (ou créez un fichier `.md` neuf avec un des modèles ci-dessous), nommez-le sans espaces ni accents (par exemple `2027-03-05-projection-chris-marker.md`), puis changez le texte. Le dossier `content/images-et-son/` est vide pour l'instant : créez-le au premier ajout.
 
 ## Le bloc du haut (entre les `---`)
 
@@ -56,5 +56,3 @@ Légende ou texte d'accompagnement.
 ## Les textes du site
 
 Le nom, la phrase d'accroche et l'adresse e-mail se règlent dans `src/lib/site.ts`. L'effet bitmap des images d'accueil (taille des pixels, couleurs) se règle en haut de `src/components/HoverImage.tsx` (`CELL`, `INK`, `PAPER`).
-
-Les articles « [Exemple] » sont là pour montrer la mise en page : supprimez-les (supprimez simplement le fichier) quand vous avez publié les vôtres.

@@ -9,8 +9,6 @@ En quelques clics sur ubu.com, on accède à des milliers d'archives rares, voir
 
 27 ans après sa création, cette bibliothèque virtuelle ne cesse de se densifier. Le site s'intéresse principalement à collecter les œuvres confidentielles d'artistes reconnus — des œuvres diffusées à toute petite échelle qui auraient complètement disparu du circuit si elles n'avaient pas été consignées scrupuleusement par des collectionneurs.
 
-![UbuWeb Archive](https://placehold.co/600x400/000000/FFFFFF?text=UbuWeb+-+Archive+Pirate)
-
 ## Kenneth Goldsmith et la poésie concrète
 
 Le projet est porté depuis ses débuts par le poète et théoricien américain Kenneth Goldsmith, qui milite pour une écriture du plagiat, de la copie et de la retranscription. Au départ, en 1996, il imagine ce site pour déposer uniquement des archives dédiées à la poésie concrète — cette poésie visuelle qui fait moins appel à la syntaxe qu'à la spatialisation des mots dans l'espace.

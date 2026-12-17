@@ -9,7 +9,7 @@ Dans toute vie nous trouverions des continents, des îles, des déserts, des mar
 
 Que le sujet de cette mémoire se trouve être un photographe et un cinéaste ne veut pas dire que sa mémoire est en soi plus intéressante que celle du monsieur qui passe (et encore moins de la dame), mais simplement qu'il a laissé, lui, des traces sur lesquelles on peut travailler, et des contours pour dresser ses cartes.
 
-![Chris Marker - Immemory](https://placehold.co/600x400/2C2C2C/FFFFFF?text=Chris+Marker+-+Immemory)
+![Plan d'une ville ancienne parcouru de tracés blancs, comme une carte de la mémoire](/media/immemory-carte.jpg)
 
 ## L'héritage numérique
 
